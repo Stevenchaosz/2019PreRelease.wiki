@@ -14,6 +14,5 @@ In order to successful give a bid, what you need to do, is to give a bid higher 
 # After each successful bid
 The program will loop again, so it allows you or other buyer to give a bid.
 # Last but not least...
-The program is not yet support type check, so for example:
-`Enter your bid: ` yes
-Will probably break the program.
+The program is not yet support type check, so for 
+`Enter your bid: ` your answer is “yes” will probably break the program.
