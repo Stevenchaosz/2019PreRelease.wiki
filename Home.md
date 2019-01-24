@@ -1,3 +1,19 @@
 Welcome to the 2019PreRelease wiki!
 # About the program
-This program works as part of the pre-release. Basically, the task 2 relies on task 1 file and task 3 relies on task 2 file. Although the programmer works extremely intending to provide you with the 
+This program works as part of the pre-release. Basically, the task 2 relies on task 1 file and task 3 relies on task 2 file. Although the programmer works extremely intending to provide you with the best experience, yet still improvement can be suggested. 
+# Buyer Number List
+You must use the given number to identify yourself:
+* 1
+* 2
+* 3
+* 4
+* 5
+* 6
+# How to give a bid
+In order to successful give a bid, what you need to do, is to give a bid higher than the current highest bid, and presumably higher than the reserve price although you don’t know exactly what the price is.
+# After each successful bid
+The program will loop again, so it allows you or other buyer to give a bid.
+# Last but not lease...
+The program is not yet support type check, so for example:
+`Enter your bid: ` yes
+Will probably break the program.
