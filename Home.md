@@ -13,7 +13,7 @@ You must use the given number to identify yourself:
 In order to successful give a bid, what you need to do, is to give a bid higher than the current highest bid, and presumably higher than the reserve price although you don’t know exactly what the price is.
 # After each successful bid
 The program will loop again, so it allows you or other buyer to give a bid.
-# Last but not lease...
+# Last but not least...
 The program is not yet support type check, so for example:
 `Enter your bid: ` yes
 Will probably break the program.
